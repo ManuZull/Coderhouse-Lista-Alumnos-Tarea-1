@@ -1,8 +1,13 @@
 <nav class="navbar">
   <div class="navbar-content">
     <ul class="navbar-list">
-      <li><a href="#">Inicio</a></li>
-      <li><a href="#">Lista</a></li>
-    </ul>    
+      <li><a routerLink="/inicio">Inicio</a></li>
+      <li><a routerLink="/alumnos">Alumnos</a></li>
+       <li><a mat-button color="primary" routerLink="/login" *ngIf="!userEmail">Login</a></li>
+     
+     
+     
+    </ul>
+   
   </div>
 </nav>
